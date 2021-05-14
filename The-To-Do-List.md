@@ -1,20 +1,19 @@
 ***
 **In progress:**
-* Cleaning up code + optimizations
+* Revamped economy system + shop and inventory
 ***
 **To do:**
-* Autoresponse features
+* More autoresponse features
 * Giveaway command
 * Welcome messages
 * Reaction roles
 * Mod logging
 * Image manipulation
 * Database implementation
-* Revamped economy system + shop and inventory
 * Music player system
 * Social media integration (pull posts from Reddit, Imgur, etc)
 * Exp/Level System
 * Dashboard (?)
 ***
 **Completed:**
-None yet lol
+* Cleaning up code + optimizations

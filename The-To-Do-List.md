@@ -12,7 +12,6 @@
 * Database implementation
 * Music player system
 * Social media integration (pull posts from Reddit, Imgur, etc)
-* Exp/Level System
 * Dashboard (?)
 ***
 **Completed:**
